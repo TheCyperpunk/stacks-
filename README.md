@@ -1,7 +1,7 @@
 # Stacks SIP
 
 ## Overview
-This repository contains the implementation of a Stacks SIP (Systematic Investment Plan) application. The platform allows users to invest in Stacks cryptocurrency on a regular schedule, similar to traditional financial SIPs.
+This repository contains the implementation of a Stacks -SIP (Systematic Investment Plan) application. The platform allows users to invest in Stacks cryptocurrency on a regular schedule, similar to traditional financial SIPs.
 
 ## Features
 - Automated investment scheduling
@@ -14,6 +14,8 @@ This repository contains the implementation of a Stacks SIP (Systematic Investme
 - Notification system for transactions
 - Secure wallet integration
 
+
+****
 ## Getting Started
 
 ### Prerequisites
@@ -27,3 +29,5 @@ This repository contains the implementation of a Stacks SIP (Systematic Investme
 ```bash
 git clone https://github.com/yourusername/stacks-sip.git
 cd stacks-sip
+
+
